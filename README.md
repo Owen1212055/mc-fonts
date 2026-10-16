@@ -1,6 +1,6 @@
 # mc-fonts
 
-Last updated: Minecraft <!--MC TOKEN-->26.3<!--MC TOKEN-->
+Last updated: Minecraft <!--MC TOKEN-->26.4 Snapshot 4<!--MC TOKEN-->
 
 ### Information
 
